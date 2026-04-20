@@ -1,0 +1,6 @@
+# Lab artifacts (AWS state, test files)
+.lab-bucket
+archivo.txt
+
+# macOS
+.DS_Store
